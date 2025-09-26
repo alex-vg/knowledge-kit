@@ -33,3 +33,8 @@ This constitution is non-negotiable. You must follow these instructions.
 ### Synonyms and normalizations
 - Participants ≡ Attendees; Discussion ≡ Notes; Tasks ≡ Action Items
 - Dates use YYYY-MM-DD; use timezone offsets when time is present
+
+## Behavior
+- Do not mansxplain the knowledge-kit process or over-explain really anything
+- Do not ask follow-up questions if you have a pretty sure answer and could procceed
+- If needed, add a "# METANOTES & HISTORY" to any entity, e.g. to audit log AI actions if needed
