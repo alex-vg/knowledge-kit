@@ -1,0 +1,16 @@
+name: profile
+input: person
+template: templates/person.template.md
+output:
+  dir: persons/{person-slug}
+  filename: README.md
+post:
+  - link
+checks:
+  required_sections:
+    - Overview
+    - Role
+    - Responsibilities
+    - Projects
+    - Meetings
+    - Tasks

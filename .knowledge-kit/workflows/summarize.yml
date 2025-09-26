@@ -1,0 +1,16 @@
+name: summarize
+input: selection | folders | repository
+defaults:
+  timeframe: last:30
+  audience: pm
+output:
+  dir: .knowledge-kit/reports
+  filename: "summary-{date}.md"
+sections:
+  - Executive Summary
+  - Highlights
+  - Key Decisions
+  - Task Status Rollup
+  - Risks and Blockers
+  - Upcoming / Next 2 Weeks
+  - Appendix: Sources

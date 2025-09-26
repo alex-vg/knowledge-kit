@@ -1,0 +1,10 @@
+name: link
+input: selection | repository
+output:
+  strategy: in-place
+rules:
+  relative_links_only: true
+  deduplicate: true
+sections:
+  links: Links
+  backlinks: Backlinks

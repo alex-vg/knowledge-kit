@@ -1,0 +1,12 @@
+name: taskify
+input: selection | files
+template: templates/task.template.md
+output:
+  dir: tasks
+  filename: "{date}-{slug}-task.md"
+checks:
+  required_fields:
+    - Title
+    - Source
+  defaults:
+    status: open

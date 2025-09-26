@@ -1,0 +1,1 @@
+Follow instructions in .knowledge-base/README.md and .knowledge-base/constitution.md

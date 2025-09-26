@@ -1,0 +1,12 @@
+name: analyze
+input: selection | folder | repository
+output:
+  dir: .knowledge-kit/reports
+  filename: "analyze-{date}.md"
+checks:
+  enforce_required_sections: true
+  detect_orphans: true
+  validate_links: true
+  task_quality:
+    require_owner_or_todo: true
+    require_deadline_or_todo: true

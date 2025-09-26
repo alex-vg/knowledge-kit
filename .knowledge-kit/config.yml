@@ -1,0 +1,24 @@
+paths:
+  meetings: meetings
+  persons: persons
+  projects: projects
+  tasks: tasks
+  decisions: decisions
+naming:
+  date_format: "YYYY-MM-DD"
+  meeting_suffix: "meeting-protocol"
+  person_readme: "README.md"
+rules:
+  require_relative_links: true
+  enforce_required_sections: true
+  forbid_empty_required_sections: true
+  link_sections:
+    forward: Links
+    backward: Backlinks
+  sort_link_lists: true
+  task_status_values: [open, in-progress, blocked, done]
+slugs:
+  normalize: true
+  spaces_to: "-"
+  lowercase: true
+  strip_punctuation: true
